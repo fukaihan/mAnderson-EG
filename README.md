@@ -27,10 +27,15 @@ The table data in the paper are averaged over 50 independent runs, each with a d
 
 In line 1195, set figure_type="single" for Figure2 and figure_type="multi" for Figure3.
 
-- `figure_type="single"`: change the parameters of Algorithm1 in line 1199-1204. change the paramenters of EG-Anderson(1) [Xin Qu et al.] in line 806-814.
+- `figure_type="single"`: change the parameters of Algorithm1 in line 1199-1204. change the paramenters of EG-Anderson(1) in line 806-814. change the parameters of Wang Alg3.1 in line 849-856. change the parameters of Peng Alg1 in line 863-870. change the parameters of Xie Alg3 in line 919-927.
 - `figure_type="multi"`: change the parameters of Algorithm1 in line 1208-1213.
 
 ### Example4.2.py
+
+In line 1281, set figure_type="single" for Figure4 and figure_type="multi" for Figure5.
+
+- `figure_type="single"`: change the parameters of Algorithm1 in line 1199-1204. change the paramenters of EG-Anderson(1) in line 806-814. change the parameters of Wang Alg3.1 in line 849-856. change the parameters of Peng Alg1 in line 863-870. change the parameters of Xie Alg3 in line 919-927.
+- `figure_type="multi"`: change the parameters of Algorithm1 in line 1208-1213.
 
 ### Example4_Tikhonov.py
 
