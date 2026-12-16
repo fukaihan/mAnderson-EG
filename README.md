@@ -19,7 +19,7 @@ Python code for the experiments in section4 of *Modified Anderson-accelerated ex
 
 |Line| Parameter | Value |
 | --- | --- | --- |
-| 10 | Dimension $n$ | 5 |
+| 10 | $n=2D$ | $D=5$ |
 | 11 | Random seed | 306 |
 | 16 | $M$ | 5000 |
 
