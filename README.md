@@ -25,6 +25,10 @@ The table data in the paper are averaged over 50 independent runs, each with a d
 
 ### Example4.1.py
 
+In line 1195, set figure_type="single" for Figure3 and figure_type="multi" for Figure2.
+
+- `src/figure_type="single"`:
+
 ### Example4.2.py
 
 ### Example4_Tikhonov.py
