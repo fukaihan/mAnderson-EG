@@ -4,10 +4,10 @@ Python code for the experiments in section4 of *Modified Anderson-accelerated ex
 
 ## Files
 
-- `src/Effective_Anderson.py`: Figure1 in Section4.1, records the effective Anderson step of Algorithm1 solving linear equations.
-- `src/Example4.1.py`: Figure2 and Figure3, comparision of six algorithms and performance of memory of history depth of Algorithm1 in Example 4.1.
-- `src/Example4.2.py`: Figure4 and Figure5, comparision of six algorithms and performance of memory of history depth of Algorithm1 in Example 4.2.
-- `src/Example4_Tikhonov.py`: Figure6 and Figure7 in Section4.3.
+- `Effective_Anderson.py`: Figure1 in Section4.1, records the effective Anderson step of Algorithm1 solving linear equations.
+- `Example4.1.py`: Figure2 and Figure3, comparision of six algorithms and performance of memory of history depth of Algorithm1 in Example 4.1.
+- `Example4.2.py`: Figure4 and Figure5, comparision of six algorithms and performance of memory of history depth of Algorithm1 in Example 4.2.
+- `Example4_Tikhonov.py`: Figure6 and Figure7 in Section4.3.
 
 ## Note
 
@@ -27,7 +27,8 @@ The table data in the paper are averaged over 50 independent runs, each with a d
 
 In line 1195, set figure_type="single" for Figure3 and figure_type="multi" for Figure2.
 
-- `src/figure_type="single"`:
+- `figure_type="single"`: change the parameters of Algorithm1 in line 1199-1204.
+- `figure_type="multi"`: change the parameters of Algorithm1 in line 1208-1213.
 
 ### Example4.2.py
 
