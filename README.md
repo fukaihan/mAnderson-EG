@@ -25,9 +25,9 @@ The table data in the paper are averaged over 50 independent runs, each with a d
 
 ### Example4.1.py
 
-In line 1195, set figure_type="single" for Figure3 and figure_type="multi" for Figure2.
+In line 1195, set figure_type="single" for Figure2 and figure_type="multi" for Figure3.
 
-- `figure_type="single"`: change the parameters of Algorithm1 in line 1199-1204.
+- `figure_type="single"`: change the parameters of Algorithm1 in line 1199-1204. change the paramenters of EG-Anderson(1) [Xin Qu et al.] in line 806-814.
 - `figure_type="multi"`: change the parameters of Algorithm1 in line 1208-1213.
 
 ### Example4.2.py
