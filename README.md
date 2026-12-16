@@ -17,6 +17,14 @@ The table data in the paper are averaged over 50 independent runs, each with a d
 
 ### Effective_Anderson_step.py
 
+|Line| Parameter | Value |
+| --- | --- | --- |
+| 10 | Dimension $n$ | 5 |
+| `x0` | `(1.3, 0.2)` | --- |
+| `tau` | `7e-4` | --- |
+| Anderson depth | `m = 1` | --- |
+| Safeguard | `nu = 0.01`, `rho = 0.999` | --- |
+
 ### Example4.1.py
 
 ### Example4.2.py
