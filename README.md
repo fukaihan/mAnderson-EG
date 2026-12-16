@@ -40,3 +40,5 @@ In line 1281, set figure_type="single" for Figure4 and figure_type="multi" for F
 ### Example4_Tikhonov.py
 
 change the parameters of problem and algorithms from line 1111-1135.
+
+For Figures 6 and 7, set num_iterations = 40. For Table 3, increase num_iterations to 10000 and perform 50 independent runs with different random seeds.
