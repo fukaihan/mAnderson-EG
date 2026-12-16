@@ -11,7 +11,7 @@ Python code for the experiments in section4 of *Modified Anderson-accelerated ex
 
 ## Note
 
-The table data in the paper are averaged over 50 independent runs, each with a different random seed. Parameters were tuned following the paper; the detailed settings are shown below.
+**The table data in the paper are averaged over 50 independent runs, each with a different random seed. Parameters were tuned following the paper; the detailed settings are shown below. Thus should change the random seed in each experiments**
 
 ## Run
 
